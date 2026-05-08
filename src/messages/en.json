@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "siteName": "ExportLighting",
+    "siteDescription": "Premium LED desk & ambient lighting manufacturer — factory direct, OEM/ODM, export-ready certifications."
+  },
+  "common": {
+    "details": "View details"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact",
+    "blog": "Blog"
+  },
+  "cta": {
+    "quote": "GET A QUOTE",
+    "wholesale": "GET WHOLESALE PRICE",
+    "requestQuote": "Request Quote",
+    "quickQuote": "Quick Quote",
+    "catalog": "Download catalog (PDF)"
+  },
+  "home": {
+    "heroBadge": "Factory Direct · OEM/ODM · Global Export",
+    "heroTitle": "Premium LED Desk & Ambient Lighting Manufacturer",
+    "heroSubtitle": "Smart, eye-caring, RGB & architectural lighting engineered for distributors — competitive MOQs, fast sampling, documentation for CE/RoHS/ETL.",
+    "scenesTitle": "Scene-ready lighting assortments",
+    "scenesSubtitle": "Curated for merchandising by workspace typologies your buyers already search for.",
+    "scenes": {
+      "homeOffice": {
+        "title": "Home Office",
+        "desc": "High-CRI task beams, ScreenBars & clamp lamps for long sessions."
+      },
+      "gaming": {
+        "title": "Gaming Setup",
+        "desc": "RGB ecosystems, wall washes & sync-ready accents for stream-ready rigs."
+      },
+      "reading": {
+        "title": "Reading & Study",
+        "desc": "Low-glare optics, RG0-friendly spectra for schools & libraries."
+      },
+      "workshop": {
+        "title": "Workshop / Maker",
+        "desc": "Industrial arms, spot optics & stable drivers for precision benches."
+      }
+    },
+    "bestsellersTitle": "Best sellers for wholesale programs",
+    "bestsellersSubtitle": "MOQs optimized for trial containers — scale repeat SKUs once velocity proves out.",
+    "advantagesTitle": "Why buyers choose our factory",
+    "advantages": {
+      "factory": {
+        "title": "Factory strength",
+        "desc": "Vertical integration from optics & heat sinks to assembly lines — stable lead times."
+      },
+      "certs": {
+        "title": "Certificates on file",
+        "desc": "CE, RoHS, FCC batches; ETL/UKCA optional runs with traceable test houses."
+      },
+      "shipping": {
+        "title": "Export experience",
+        "desc": "20+ countries shipped — Incoterms flexible, consolidated forwarding available."
+      }
+    },
+    "trustTitle": "Trusted by global traders",
+    "trustSubtitle": "References & factory audit reports available under NDA after serious inquiry.",
+    "stats": {
+      "countries": "Export markets",
+      "lines": "Automated lines",
+      "sqm": "Production space",
+      "oem": "OEM/ODM programs"
+    },
+    "statValues": {
+      "countries": "20+",
+      "lines": "6",
+      "sqm": "12,000㎡",
+      "oem": "120+"
+    },
+    "testimonials": {
+      "one": {
+        "quote": "Their documentation package cleared EU customs without rework — rare for first container.",
+        "author": "Procurement Lead, DACH distributor"
+      },
+      "two": {
+        "quote": "RGB desk lamp trial MOQ let us validate Amazon velocity before scaling.",
+        "author": "Category Manager, US omnichannel brand"
+      }
+    }
+  },
+  "products": {
+    "title": "Product catalog",
+    "subtitle": "Filter by category, color temperature range, and feature bundles.",
+    "filters": {
+      "category": "Category",
+      "cct": "Color temperature",
+      "features": "Features",
+      "all": "All",
+      "clear": "Clear filters"
+    },
+    "categories": {
+      "desk-lamp": "Desk lamps",
+      "ambient": "Ambient",
+      "floor-lamp": "Floor lamps",
+      "strip-light": "Strip systems"
+    },
+    "cctOptions": {
+      "any": "Any CCT",
+      "warm": "Warm dominant (≤3500K)",
+      "neutral": "Neutral (3500–4500K)",
+      "cool": "Cool (≥4500K)",
+      "rgb": "RGB / RGBWW"
+    },
+    "featureLabels": {
+      "rgb": "RGB",
+      "wireless-charging": "Wireless charging",
+      "eye-caring": "Eye-caring",
+      "dimmable": "Dimmable",
+      "voice": "Voice / smart",
+      "usb-c": "USB-C power",
+      "scheduler": "Scheduling"
+    },
+    "card": {
+      "moq": "MOQ",
+      "from": "EXW indicative"
+    },
+    "empty": "No products match these filters."
+  },
+  "product": {
+    "specs": "Specifications",
+    "applications": "Recommended scenes",
+    "highlights": "Engineering highlights",
+    "description": "Overview",
+    "related": "Related products",
+    "formTitle": "Request a quotation",
+    "formSubtitle": "Tell us volumes, destination port, and branding needs.",
+    "quantity": "Estimated quantity",
+    "color": "Finish / colorway",
+    "colorPlaceholder": "e.g. Matte black, OEM white-label",
+    "message": "Project notes",
+    "submit": "Submit inquiry",
+    "success": "Thanks — our export team replies within 1 business day.",
+    "gallery": "Gallery",
+    "sku": "SKU"
+  },
+  "specLabels": {
+    "material": "Material",
+    "power": "Power",
+    "voltage": "Voltage",
+    "cct": "CCT / spectrum",
+    "cri": "CRI",
+    "lifespan": "Lifespan",
+    "moq": "MOQ",
+    "certificates": "Certificates",
+    "dimensions": "Dimensions",
+    "weight": "Weight",
+    "beamAngle": "Beam angle",
+    "ipRating": "IP rating",
+    "connectivity": "Connectivity",
+    "lumens": "Lumens",
+    "warranty": "Warranty"
+  },
+  "about": {
+    "title": "About ExportLighting",
+    "subtitle": "Shenzhen-area manufacturing campus focused on export-grade desk & ambient luminaires.",
+    "storyTitle": "Factory story",
+    "story": "Founded by optical engineers and supply-chain operators, we merged Tier-1 LED sourcing with industrial design studios serving EU/US traders. Today we ship finished goods and CKD kits with bilingual QC protocols.",
+    "timelineTitle": "Milestones",
+    "milestones": {
+      "m1": { "year": "2012", "text": "ISO-quality metalworking partner network established." },
+      "m2": { "year": "2016", "text": "Smart RGB desk lamp platform launched for crowdfunding brands." },
+      "m3": { "year": "2019", "text": "Dedicated photometric lab + aging room commissioned." },
+      "m4": { "year": "2024", "text": "Expanded ODM industrial design studio & CMF library." }
+    },
+    "capacityTitle": "Production capacity",
+    "capacity": {
+      "lines": "Six flexible assembly lines balancing mass SKUs and pilot runs.",
+      "qc": "100% hi-pot on AC SKUs, AQL sampling on cosmetics.",
+      "rd": "Optical simulation (LightTools trace files) available under NDA."
+    },
+    "oemTitle": "OEM / ODM workflow",
+    "oemSteps": {
+      "s1": "Brief & target landed cost",
+      "s2": "Optical + CMF concepts",
+      "s3": "EVT/DVT builds & certifications",
+      "s4": "Pilot run & export packing approval",
+      "s5": "Mass production & replenishment forecasts"
+    },
+    "certsTitle": "Compliance toolkit",
+    "certsBody": "Document bundles include BOM declarations, risk assessments, and declaration of conformity templates. Project-specific CB/ETL filings quoted separately."
+  },
+  "contact": {
+    "title": "Contact & multi-SKU inquiry",
+    "subtitle": "Attach quantities per SKU — ideal for assortment RFQs.",
+    "multiSkuHint": "Reference multiple products by SKU or slug.",
+    "whatsapp": "WhatsApp business",
+    "email": "Export sales email",
+    "address": "Visit by appointment",
+    "addressValue": "Shenzhen · Guangdong · China",
+    "hours": "Business hours",
+    "hoursValue": "Mon–Sat 09:00–18:30 CST",
+    "form": {
+      "company": "Company",
+      "name": "Contact name",
+      "region": "Destination region",
+      "channel": "Sales channel",
+      "channelPlaceholder": "Amazon / distributor / project tender…",
+      "products": "Products & quantities",
+      "productsPlaceholder": "Example: EL-DL-RGB-01 × 800 pcs; EL-DL-WC-02 × 400 pcs",
+      "submit": "Send inquiry"
+    }
+  },
+  "blog": {
+    "title": "Insights",
+    "subtitle": "Lighting compliance notes, merchandising tips, and factory capability drops.",
+    "read": "Read article",
+    "posts": {
+      "p1": {
+        "title": "Building an EU-compliant RGB desk lamp datasheet",
+        "excerpt": "What traders should verify before the first CE declaration.",
+        "date": "2026-04-02"
+      },
+      "p2": {
+        "title": "Merchandising ambient lighting for gaming aisles",
+        "excerpt": "Bundle math that lifts attach rate without clogging shelf depth.",
+        "date": "2026-03-18"
+      },
+      "p3": {
+        "title": "ODM timelines that survive peak season",
+        "excerpt": "EVT/DVT gates aligned with forwarders and certification labs.",
+        "date": "2026-02-05"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "Factory-direct LED desk & ambient lighting for serious exporters.",
+    "rights": "© {year} ExportLighting. All rights reserved.",
+    "oem": "OEM/ODM",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "applications": {
+    "home-office": "Home office",
+    "gaming": "Gaming",
+    "reading": "Reading",
+    "workshop": "Workshop",
+    "bedroom": "Bedroom"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "siteName": "ExportLighting",
+    "siteDescription": "高端 LED 桌面与氛围灯制造商 — 工厂直销、OEM/ODM、出口认证齐备。"
+  },
+  "common": {
+    "details": "查看详情"
+  },
+  "nav": {
+    "home": "首页",
+    "products": "产品中心",
+    "about": "关于我们",
+    "contact": "联系询价",
+    "blog": "博客"
+  },
+  "cta": {
+    "quote": "获取报价",
+    "wholesale": "批发询价",
+    "requestQuote": "询价",
+    "quickQuote": "快速询价",
+    "catalog": "下载目录（PDF）"
+  },
+  "home": {
+    "heroBadge": "工厂直销 · OEM/ODM · 全球出口",
+    "heroTitle": "Premium LED Desk & Ambient Lighting Manufacturer",
+    "heroSubtitle": "面向分销商的智能 / 护眼 / RGB 与建筑化照明 — MOQ 友好、样品迅速、CE/RoHS/ETL 文件齐备。",
+    "scenesTitle": "场景化产品矩阵",
+    "scenesSubtitle": "按海外买家常用的工作场景陈列，提升转化率与连带采购。",
+    "scenes": {
+      "homeOffice": {
+        "title": "家庭办公",
+        "desc": "高显指读写光、屏幕挂灯与夹灯，适合长时间伏案。"
+      },
+      "gaming": {
+        "title": "电竞桌面",
+        "desc": "RGB 生态、墙洗与可联动灯效，打造主播级灯效墙。"
+      },
+      "reading": {
+        "title": "阅读学习",
+        "desc": "低眩光光学与 RG0 友好光谱，校园与图书馆渠道友好。"
+      },
+      "workshop": {
+        "title": "工坊制造",
+        "desc": "工业悬臂与聚光光学，稳定驱动适配精密作业台面。"
+      }
+    },
+    "bestsellersTitle": "批发热销精选",
+    "bestsellersSubtitle": "试单 MOQ 适配拼箱，卖爆后可快速放大单一 SKU。",
+    "advantagesTitle": "买家选择我们的理由",
+    "advantages": {
+      "factory": {
+        "title": "工厂实力",
+        "desc": "从散热结构到整机组装的垂直整合，交期更可控。"
+      },
+      "certs": {
+        "title": "认证资料",
+        "desc": "CE、RoHS、FCC 批次齐备；ETL/UKCA 可选实验室建档。"
+      },
+      "shipping": {
+        "title": "出口经验",
+        "desc": "出口 20+ 国家，条款灵活，支持拼箱与货代协同。"
+      }
+    },
+    "trustTitle": "全球贸易商信赖",
+    "trustSubtitle": "重点客户可提供验厂与合规文件（签订保密协议后）。",
+    "stats": {
+      "countries": "出口市场",
+      "lines": "自动化产线",
+      "sqm": "生产面积",
+      "oem": "OEM/ODM 项目"
+    },
+    "statValues": {
+      "countries": "20+",
+      "lines": "6",
+      "sqm": "12,000㎡",
+      "oem": "120+"
+    },
+    "testimonials": {
+      "one": {
+        "quote": "首批柜欧盟清关一次过，文件齐是我们复购的关键。",
+        "author": "中欧渠道采购负责人"
+      },
+      "two": {
+        "quote": "RGB 台灯试单 MOQ 让我们低成本验证亚马逊流速。",
+        "author": "美国全渠道品牌品类经理"
+      }
+    }
+  },
+  "products": {
+    "title": "产品中心",
+    "subtitle": "按品类、色温区间与功能组合筛选，快速匹配报价清单。",
+    "filters": {
+      "category": "品类",
+      "cct": "色温",
+      "features": "功能",
+      "all": "全部",
+      "clear": "清除筛选"
+    },
+    "categories": {
+      "desk-lamp": "桌面台灯",
+      "ambient": "氛围灯",
+      "floor-lamp": "落地灯",
+      "strip-light": "灯带系统"
+    },
+    "cctOptions": {
+      "any": "不限",
+      "warm": "偏暖（≤3500K）",
+      "neutral": "中性（3500–4500K）",
+      "cool": "偏冷（≥4500K）",
+      "rgb": "RGB / RGBWW"
+    },
+    "featureLabels": {
+      "rgb": "RGB",
+      "wireless-charging": "无线充电",
+      "eye-caring": "护眼",
+      "dimmable": "调光",
+      "voice": "语音 / 智能",
+      "usb-c": "USB-C 供电",
+      "scheduler": "定时场景"
+    },
+    "card": {
+      "moq": "MOQ",
+      "from": "EXW 参考价"
+    },
+    "empty": "没有符合筛选条件的产品。"
+  },
+  "product": {
+    "specs": "规格参数",
+    "applications": "适用场景",
+    "highlights": "工程亮点",
+    "description": "产品概述",
+    "related": "相关产品",
+    "formTitle": "提交询价",
+    "formSubtitle": "填写预计数量、目的港与贴牌需求，销售同事将尽快回复。",
+    "quantity": "预计数量",
+    "color": "颜色 / 表面处理",
+    "colorPlaceholder": "如：磨砂黑、中性贴牌",
+    "message": "项目备注",
+    "submit": "发送询价",
+    "success": "感谢提交，我们将在 1 个工作日内邮件回复。",
+    "gallery": "图集",
+    "sku": "型号"
+  },
+  "specLabels": {
+    "material": "材质",
+    "power": "功率",
+    "voltage": "电压",
+    "cct": "色温 / 光谱",
+    "cri": "显色指数",
+    "lifespan": "寿命",
+    "moq": "起订量",
+    "certificates": "认证",
+    "dimensions": "尺寸",
+    "weight": "重量",
+    "beamAngle": "光束角",
+    "ipRating": "防护等级",
+    "connectivity": "连接方式",
+    "lumens": "光通量",
+    "warranty": "质保"
+  },
+  "about": {
+    "title": "关于 ExportLighting",
+    "subtitle": "位于深圳产业带的出口级桌面与氛围灯制造基地。",
+    "storyTitle": "工厂简介",
+    "story": "团队由光学工程师与供应链专家创立，将一线 LED 资源与面向欧美渠道工业设计结合。今日我们提供成品与 CKD，执行双语质检流程。",
+    "timelineTitle": "里程碑",
+    "milestones": {
+      "m1": { "year": "2012", "text": "建立通过 ISO 审核的金属加工伙伴网络。" },
+      "m2": { "year": "2016", "text": "发布面向众筹品牌的智能 RGB 台灯平台。" },
+      "m3": { "year": "2019", "text": "自建配光实验室与老化房。" },
+      "m4": { "year": "2024", "text": "扩建 ODM 工业设计中心与 CMF 材料库。" }
+    },
+    "capacityTitle": "生产能力",
+    "capacity": {
+      "lines": "六条柔性产线兼顾量产与试产。",
+      "qc": "交流款 100% 耐压，外观按 AQL 抽检。",
+      "rd": "可在保密协议下提供光学仿真（LightTools）轨迹文件。"
+    },
+    "oemTitle": "OEM / ODM 流程",
+    "oemSteps": {
+      "s1": "需求与目标到岸成本",
+      "s2": "光学 + CMF 概念",
+      "s3": "EVT/DVT 打样与认证",
+      "s4": "试产与外箱方案确认",
+      "s5": "量产与滚动预测"
+    },
+    "certsTitle": "合规工具包",
+    "certsBody": "文件包含 BOM 宣告、风险评估与 DoC 模板；项目制 CB/ETL 另报价。"
+  },
+  "contact": {
+    "title": "联系与多 SKU 询价",
+    "subtitle": "一次填写多个型号数量，适合组合柜询价。",
+    "multiSkuHint": "可用 SKU 或 slug 引用多款产品。",
+    "whatsapp": "WhatsApp 商务号",
+    "email": "出口销售邮箱",
+    "address": "拜访（预约制）",
+    "addressValue": "中国 · 广东 · 深圳",
+    "hours": "工作时间",
+    "hoursValue": "周一至周六 09:00–18:30（北京时间）",
+    "form": {
+      "company": "公司名称",
+      "name": "联系人",
+      "region": "目标市场",
+      "channel": "销售渠道",
+      "channelPlaceholder": "亚马逊 / 分销商 / 工程投标…",
+      "products": "产品与数量",
+      "productsPlaceholder": "示例：EL-DL-RGB-01 × 800；EL-DL-WC-02 × 400",
+      "submit": "发送询价"
+    }
+  },
+  "blog": {
+    "title": "洞察",
+    "subtitle": "合规提示、陈列技巧与工厂能力更新。",
+    "read": "阅读全文",
+    "posts": {
+      "p1": {
+        "title": "如何整理欧盟合规的 RGB 台灯技术册",
+        "excerpt": "首批 CE 宣告前务必核对的关键测试项。",
+        "date": "2026-04-02"
+      },
+      "p2": {
+        "title": "电竞货架的氛围灯组合陈列",
+        "excerpt": "提升连带率又不占用过多深度的组合算法。",
+        "date": "2026-03-18"
+      },
+      "p3": {
+        "title": "扛过旺季高峰的 ODM 时间表",
+        "excerpt": "EVT/DVT 节点如何与货代、实验室同步。",
+        "date": "2026-02-05"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "面向严肃出口商的工厂直销 LED 桌面与氛围灯。",
+    "rights": "© {year} ExportLighting 版权所有。",
+    "oem": "OEM/ODM",
+    "privacy": "隐私",
+    "terms": "条款"
+  },
+  "applications": {
+    "home-office": "家庭办公",
+    "gaming": "电竞",
+    "reading": "阅读",
+    "workshop": "工坊",
+    "bedroom": "卧室"
+  }
+}
