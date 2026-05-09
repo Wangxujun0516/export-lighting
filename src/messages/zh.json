@@ -4,7 +4,8 @@
     "siteDescription": "高端 LED 桌面与氛围灯制造商 — 工厂直销、OEM/ODM、出口认证齐备。"
   },
   "common": {
-    "details": "查看详情"
+    "details": "查看详情",
+    "search": "搜索"
   },
   "nav": {
     "home": "首页",
@@ -94,7 +95,8 @@
       "cct": "色温",
       "features": "功能",
       "all": "全部",
-      "clear": "清除筛选"
+      "clear": "清除筛选",
+      "searchPlaceholder": "搜索型号或产品名称..."
     },
     "categories": {
       "desk-lamp": "桌面台灯",
@@ -139,7 +141,8 @@
     "submit": "发送询价",
     "success": "感谢提交，我们将在 1 个工作日内邮件回复。",
     "gallery": "图集",
-    "sku": "型号"
+    "sku": "型号",
+    "certifications": "出口认证"
   },
   "specLabels": {
     "material": "材质",

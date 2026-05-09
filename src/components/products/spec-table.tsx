@@ -1,45 +1,19 @@
 import type { Dictionary } from "@/lib/get-dictionary";
-import type { ProductSpecs } from "@/lib/products";
-
-const order: Array<keyof ProductSpecs> = [
-  "material",
-  "power",
-  "voltage",
-  "cct",
-  "cri",
-  "lifespan",
-  "lumens",
-  "dimensions",
-  "weight",
-  "beamAngle",
-  "ipRating",
-  "connectivity",
-  "moq",
-  "warranty",
-  "certificates",
-];
 
 export function SpecTable({
   dict,
   specs,
 }: {
   dict: Dictionary;
-  specs: ProductSpecs;
+  specs?: Record<string, string>;
 }) {
-  const rows = order
-    .map((key) => {
-      const value = specs[key];
-      if (value === undefined || value === null || value === "") return null;
-      const label =
-        dict.specLabels[key as keyof typeof dict.specLabels] ??
-        String(key);
-      const display =
-        key === "certificates" && Array.isArray(value)
-          ? value.join(" · ")
-          : String(value);
-      return { label, display };
-    })
-    .filter(Boolean) as { label: string; display: string }[];
+  if (!specs) return null;
+
+  const rows = Object.entries(specs).map(([key, value]) => {
+    // 尝试从字典中获取翻译，如果没有则显示原始 Key
+    const label = dict.specLabels[key as keyof typeof dict.specLabels] ?? key;
+    return { label, display: String(value) };
+  });
 
   return (
     <div className="overflow-hidden rounded-xl border bg-card shadow-sm">

@@ -28,7 +28,7 @@ import Image from "next/image";
 
 export function generateStaticParams() {
   return locales.flatMap((locale) =>
-    products.map((p) => ({ locale, slug: p.slug })),
+    products.map((p) => ({ locale, slug: p.id })),
   );
 }
 
@@ -41,8 +41,7 @@ export async function generateMetadata({
   if (!isLocale(raw)) return {};
   const product = getProductBySlug(slug);
   if (!product) return {};
-  const dict = getDictionary(raw as Locale);
-  const title = raw === "zh" ? product.nameZh : product.nameEn;
+  const title = raw === "zh" ? product.titleZh : product.titleEn;
   const description = raw === "zh" ? product.shortZh : product.shortEn;
   const path = `/${raw}/products/${slug}/`;
   return {
@@ -70,7 +69,7 @@ export default async function ProductDetailPage({
   if (!product) notFound();
   const dict = getDictionary(locale);
   const related = getRelatedProducts(slug, 3);
-  const title = locale === "zh" ? product.nameZh : product.nameEn;
+  const title = locale === "zh" ? product.titleZh : product.titleEn;
 
   const productLd = {
     "@context": "https://schema.org",
@@ -84,12 +83,11 @@ export default async function ProductDetailPage({
       "@type": "Brand",
       name: dict.meta.siteName,
     },
-    category: product.category,
-    additionalProperty: Object.entries(product.specs).map(([k, v]) => ({
+    additionalProperty: product.specs ? Object.entries(product.specs).map(([k, v]) => ({
       "@type": "PropertyValue",
       name: k,
-      value: Array.isArray(v) ? v.join(", ") : String(v),
-    })),
+      value: String(v),
+    })) : [],
   };
 
   const breadcrumbsLd = {
@@ -112,7 +110,7 @@ export default async function ProductDetailPage({
         "@type": "ListItem",
         position: 3,
         name: title,
-        item: `${siteUrl}/${locale}/products/${product.slug}/`,
+        item: `${siteUrl}/${locale}/products/${product.id}/`,
       },
     ],
   };
@@ -143,11 +141,10 @@ export default async function ProductDetailPage({
           </div>
           <div className="space-y-6">
             <div className="flex flex-wrap gap-2">
-              <Badge variant="tech">{dict.products.categories[product.category]}</Badge>
               <Badge variant="outline">{dict.product.sku}: {product.sku}</Badge>
-              {product.features.map((f) => (
-                <Badge key={f} variant="secondary">
-                  {dict.products.featureLabels[f]}
+              {product.tags.map((t) => (
+                <Badge key={t} variant="secondary">
+                  {t}
                 </Badge>
               ))}
             </div>
@@ -165,7 +162,7 @@ export default async function ProductDetailPage({
                   {dict.products.card.from}
                 </p>
                 <p className="text-2xl font-semibold text-primary">
-                  {product.priceRangeUsd}
+                  {product.price}
                 </p>
               </div>
               <Separator orientation="vertical" className="hidden h-10 sm:block" />
@@ -190,14 +187,16 @@ export default async function ProductDetailPage({
           </div>
         </div>
 
-        <section className="mt-16 space-y-6">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <h2 className="text-2xl font-semibold tracking-tight">
-              {dict.product.specs}
-            </h2>
-          </div>
-          <SpecTable dict={dict} specs={product.specs} />
-        </section>
+        {product.specs && (
+          <section className="mt-16 space-y-6">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+              <h2 className="text-2xl font-semibold tracking-tight">
+                {dict.product.specs}
+              </h2>
+            </div>
+            <SpecTable dict={dict} specs={product.specs} />
+          </section>
+        )}
 
         <section className="mt-16 grid gap-10 lg:grid-cols-2">
           <div className="space-y-4">
@@ -219,23 +218,15 @@ export default async function ProductDetailPage({
           </div>
           <div className="space-y-4">
             <h2 className="text-2xl font-semibold tracking-tight">
-              {dict.product.applications}
+              {dict.product.certifications || "Certifications"}
             </h2>
             <div className="flex flex-wrap gap-2">
-              {product.applications.map((a) => (
-                <Badge key={a} variant="outline">
-                  {dict.applications[a]}
+              {product.certifications.map((c) => (
+                <Badge key={c} variant="outline">
+                  {c}
                 </Badge>
               ))}
             </div>
-            <h3 className="text-lg font-semibold">{dict.product.highlights}</h3>
-            <ul className="list-disc space-y-2 pl-5 text-sm text-muted-foreground">
-              {(locale === "zh" ? product.highlightsZh : product.highlightsEn).map(
-                (h) => (
-                  <li key={h}>{h}</li>
-                ),
-              )}
-            </ul>
           </div>
         </section>
 
@@ -245,25 +236,26 @@ export default async function ProductDetailPage({
           </h2>
           <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((p) => (
-              <Card key={p.slug} className="overflow-hidden pt-0">
-                <div className="relative aspect-[16/10] bg-muted">
+              <Card key={p.id} className="group overflow-hidden pt-0 transition-all hover:shadow-md">
+                <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                   <Image
-                    src={p.images[0]}
-                    alt={locale === "zh" ? p.nameZh : p.nameEn}
+                    src={p.image}
+                    alt={locale === "zh" ? p.titleZh : p.titleEn}
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
                     sizes="360px"
+                    unoptimized
                   />
                 </div>
-                <CardHeader>
-                  <CardTitle className="text-base">
-                    {locale === "zh" ? p.nameZh : p.nameEn}
+                <CardHeader className="p-4">
+                  <CardTitle className="line-clamp-1 text-base">
+                    {locale === "zh" ? p.titleZh : p.titleEn}
                   </CardTitle>
-                  <CardDescription>{p.priceRangeUsd}</CardDescription>
+                  <CardDescription className="font-medium text-primary">{p.price}</CardDescription>
                 </CardHeader>
-                <CardContent>
-                  <Button asChild variant="outline" className="w-full">
-                    <Link href={`/${locale}/products/${p.slug}/`}>
+                <CardContent className="px-4 pb-4">
+                  <Button asChild variant="outline" size="sm" className="w-full">
+                    <Link href={`/${locale}/products/${p.id}/`}>
                       {dict.common.details}
                     </Link>
                   </Button>

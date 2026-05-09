@@ -44,8 +44,8 @@ export default async function ProductsPage({
     itemListElement: products.map((p, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      item: `${siteUrl}/${locale}/products/${p.slug}/`,
-      name: locale === "zh" ? p.nameZh : p.nameEn,
+      item: `${siteUrl}/${locale}/products/${p.id}/`,
+      name: locale === "zh" ? p.titleZh : p.titleEn,
     })),
   };
 

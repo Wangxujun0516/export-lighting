@@ -1,0 +1,59 @@
+[
+  {
+    "id": "aurora-rgb-desk-lamp-pro",
+    "sku": "EL-DL-RGB-01",
+    "price": "$12.80 – $18.50",
+    "moq": 500,
+    "image": "/images/products/aurora-pro-main.webp",
+    "images": [
+      "/images/products/aurora-pro-main.webp",
+      "/images/products/aurora-pro-angle-1.webp",
+      "/images/products/aurora-pro-gaming.webp",
+      "/images/products/aurora-pro-office.webp",
+      "/images/products/aurora-pro-detail.webp"
+    ],
+    "tags": ["Gaming", "Home Office", "RGB"],
+    "certifications": ["CE", "RoHS", "FCC"],
+    "titleEn": "Aurora RGB Desk Lamp Pro",
+    "titleZh": "极光 RGB 桌面氛围灯 Pro",
+    "shortEn": "Full-spectrum RGBWW desk lamp with app scenes, metal body.",
+    "shortZh": "全光谱 RGBWW 桌面灯，App 场景，金属机身。",
+    "descriptionEn": "Designed for gaming setups and creative studios, Aurora delivers smooth color gradients and high CRI whites.",
+    "descriptionZh": "面向电竞桌面与创意工作台，色彩过渡顺滑，白光高显指适合读写。",
+    "specs": {
+      "material": "Aluminum alloy + ABS",
+      "power": "15W",
+      "voltage": "100–240V AC",
+      "cct": "2700K–6500K + RGB",
+      "cri": "Ra ≥ 90",
+      "lifespan": "50,000 hrs"
+    }
+  },
+  {
+    "id": "chargebeam-qi-wireless-desk-lamp",
+    "sku": "EL-DL-WC-02",
+    "price": "$14.20 – $21.00",
+    "moq": 300,
+    "image": "/images/products/chargebeam-main.webp",
+    "images": [
+      "/images/products/chargebeam-main.webp",
+      "/images/products/chargebeam-wireless.webp",
+      "/images/products/chargebeam-side.webp"
+    ],
+    "tags": ["Home Office", "Wireless Charging"],
+    "certifications": ["CE", "RoHS", "Qi 1.3"],
+    "titleEn": "ChargeBeam Qi Wireless Charging Desk Lamp",
+    "titleZh": "ChargeBeam Qi 无线充电护眼台灯",
+    "shortEn": "15W Qi pad + adjustable arm, dual USB-C ports.",
+    "shortZh": "15W Qi 充电板 + 可调灯臂，双 USB-C。",
+    "descriptionEn": "Integrated wireless charging reduces cable clutter, while asymmetrical optical design reduces glare.",
+    "descriptionZh": "无线充电减少线缆，非对称光学设计降低眩光，适合长时间阅读。",
+    "specs": {
+      "material": "ABS + Steel",
+      "power": "12W Lighting + 15W Qi",
+      "voltage": "100–240V AC",
+      "cct": "3000K / 4000K / 5000K",
+      "cri": "Ra ≥ 95"
+    }
+  }
+]

@@ -126,6 +126,7 @@ export function HomeView({
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
               priority
+              unoptimized
             />
             <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-background/90 to-transparent p-6">
               <p className="text-sm font-medium">
@@ -161,6 +162,7 @@ export function HomeView({
                     fill
                     className="object-cover"
                     sizes="280px"
+                    unoptimized
                   />
                 </div>
                 <CardHeader>
@@ -192,7 +194,7 @@ export function HomeView({
         <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {featured.map((p, i) => (
             <motion.div
-              key={p.slug}
+              key={p.id}
               custom={i}
               variants={fade}
               initial="hidden"
@@ -202,22 +204,23 @@ export function HomeView({
               <Card className="flex h-full flex-col overflow-hidden pt-0">
                 <div className="relative aspect-[4/3] bg-muted">
                   <Image
-                    src={p.images[0]}
-                    alt={locale === "zh" ? p.nameZh : p.nameEn}
+                    src={p.image}
+                    alt={locale === "zh" ? p.titleZh : p.titleEn}
                     fill
                     className="object-cover"
                     sizes="320px"
+                    unoptimized
                   />
                 </div>
                 <CardHeader className="space-y-2">
                   <CardTitle className="text-base leading-snug">
-                    {locale === "zh" ? p.nameZh : p.nameEn}
+                    {locale === "zh" ? p.titleZh : p.titleEn}
                   </CardTitle>
                   <CardDescription className="line-clamp-2">
                     {locale === "zh" ? p.shortZh : p.shortEn}
                   </CardDescription>
                   <div className="flex flex-wrap gap-2 pt-1">
-                    <Badge variant="outline">{p.priceRangeUsd}</Badge>
+                    <Badge variant="outline">{p.price}</Badge>
                     <Badge variant="secondary">
                       MOQ {p.moq.toLocaleString()}+
                     </Badge>
@@ -225,7 +228,7 @@ export function HomeView({
                 </CardHeader>
                 <CardContent className="mt-auto flex gap-2">
                   <Button asChild variant="default" className="flex-1">
-                    <Link href={`${base}/products/${p.slug}/`}>
+                    <Link href={`${base}/products/${p.id}/`}>
                       {dict.common.details}
                     </Link>
                   </Button>

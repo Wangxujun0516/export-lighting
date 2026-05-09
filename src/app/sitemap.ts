@@ -3,6 +3,8 @@ import { locales } from "@/lib/i18n-config";
 import { products } from "@/lib/products";
 import { siteUrl } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 const staticSegments = ["products", "about", "contact", "blog"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -27,7 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     for (const p of products) {
       entries.push({
-        url: `${siteUrl}/${locale}/products/${p.slug}/`,
+        url: `${siteUrl}/${locale}/products/${p.id}/`,
         lastModified: new Date(),
         changeFrequency: "weekly",
         priority: 0.7,

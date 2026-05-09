@@ -4,7 +4,8 @@
     "siteDescription": "Premium LED desk & ambient lighting manufacturer — factory direct, OEM/ODM, export-ready certifications."
   },
   "common": {
-    "details": "View details"
+    "details": "View details",
+    "search": "Search"
   },
   "nav": {
     "home": "Home",
@@ -94,7 +95,8 @@
       "cct": "Color temperature",
       "features": "Features",
       "all": "All",
-      "clear": "Clear filters"
+      "clear": "Clear filters",
+      "searchPlaceholder": "Search SKU / Name..."
     },
     "categories": {
       "desk-lamp": "Desk lamps",
@@ -139,7 +141,8 @@
     "submit": "Submit inquiry",
     "success": "Thanks — our export team replies within 1 business day.",
     "gallery": "Gallery",
-    "sku": "SKU"
+    "sku": "SKU",
+    "certifications": "Certifications"
   },
   "specLabels": {
     "material": "Material",
